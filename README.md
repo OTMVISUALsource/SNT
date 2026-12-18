@@ -37,6 +37,14 @@ Open a gallery in the Studio. The editor has five tabs, with a live desktop/mobi
 
 When you add a Dropbox video, the Studio scans it once and keeps its **5 best frames** (sharp, well‑exposed, all different) as small images in your repo. The gallery cover shuffles through those frames with smooth crossfades. One video gives one floating thumbnail card, and several videos give a drifting carousel. Clients only download those small images for the cover, never the videos. If a video can't be read from its link, click **Choose file** and pick the same video on your computer. It isn't uploaded; only the 5 frames are saved.
 
+## Growth tab (retainers + analytics)
+
+Open a gallery → **Growth**:
+
+- **Retainer tracker:** set videos per month (e.g. 10 or 15). Clients see "3 of 15 videos delivered · 12 remaining" as a segmented bar. With **Count automatically** on, it counts the videos you add to the gallery each month and starts over on the 1st. Turn it off to set the number yourself with − / +.
+- **Social analytics:** pick the platform and handle, then add each update's **followers** (green), **profile visits** (white) and **views** (blue). Each metric gets its own growth chart and a "+735 (+6.2%) since Nov 20" badge.
+- Click **Publish** after updating. Every time the client opens or refreshes the gallery, the numbers count up from your last update to the new totals.
+
 ## Live chat (free, one‑time setup)
 
 Open **Studio → Dashboard → Messages** and follow the 6 steps. In short: create a free Firebase project, add a Realtime Database and an email/password user, then paste the config into SNT and publish the rules it shows you. After that:
